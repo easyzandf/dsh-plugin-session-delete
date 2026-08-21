@@ -1,0 +1,7 @@
+# dsh-plugin-session-delete bundle patch: mounts the session-delete row.
+# The loader composes this file when the package is installed as a profile
+# dependency (dsh plugin --profile web add <pkg>). Remove the dependency to
+# uninstall.
+- insert:
+    - id: session-delete
+      name: 'dsh-plugin-session-delete'
