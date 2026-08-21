@@ -1,0 +1,11 @@
+{
+  "name": "dsh-plugin-session-delete",
+  "owner": "easyzandf",
+  "url": "https://github.com/easyzandf/dsh-plugin-session-delete",
+  "category": "session",
+  "description": {
+    "en": "Permanently delete a session from the three-dot menu: stops the live agent and erases the session log, projection-cache rows, workspace accounting, and spill files on disk.",
+    "zh": "会话彻底删除：⋮ 菜单 → 删除会话，停止运行中的智能体，并清除磁盘上的会话日志、投影缓存、工作区登记与 spill 缓存。"
+  },
+  "npm": "dsh-plugin-session-delete"
+}
