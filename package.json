@@ -1,0 +1,55 @@
+{
+  "name": "dsh-plugin-session-delete",
+  "version": "0.1.0",
+  "description": "Permanently delete a session (conversation) from the three-dot menu: stops the live agent and erases the session log, projection-cache rows, workspace accounting, and spill files on disk. · 会话彻底删除：⋮ 菜单 → 删除会话，连同磁盘日志、投影缓存、工作区登记一并清除。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-gateway",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-agent-loop": "^0.1.0-rc.8",
+    "@deepseek-ai/dsh-session": "^0.1.0-rc.8",
+    "@deepseek-ai/dsh-session-persistence": "^0.1.0-rc.8",
+    "@deepseek-ai/dsh-session-projection-cache": "^0.1.0-rc.8",
+    "@deepseek-ai/dsh-workspace": "^0.1.0-rc.8",
+    "@deepseek-ai/dsh-typert-protocol": "^0.1.0-rc.8",
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "session",
+    "delete",
+    "conversation"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/easyzandf/dsh-plugin-session-delete.git"
+  },
+  "homepage": "https://github.com/easyzandf/dsh-plugin-session-delete",
+  "bugs": {
+    "url": "https://github.com/easyzandf/dsh-plugin-session-delete/issues"
+  }
+}
